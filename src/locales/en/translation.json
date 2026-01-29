@@ -1,0 +1,80 @@
+{
+    "header": {
+        "title": "AI Gündem",
+        "tagline": "AI & Technology",
+        "latest": "Breaking",
+        "tech": "Technology",
+        "ethics": "Ethics",
+        "about": "About",
+        "searchPlaceholder": "Search news..."
+    },
+    "hero": {
+        "badge": "n8n + Sheets Automated News Pipeline Active",
+        "titlePrefix": "FUTURE",
+        "titleSuffix": "NEWS",
+        "description": "Keep your pulse on the AI ecosystem. Latest updates on Neural Links, AI breakthroughs, and the tech world.",
+        "startReading": "Start Reading",
+        "subscribe": "Subscribe to Newsletter"
+    },
+    "categories": {
+        "All": "HOME",
+        "Yapay Zekâ": "Artificial Intelligence",
+        "Ürün & Platformlar": "Products & Platforms",
+        "Donanım & Çipler": "Hardware & Chips",
+        "Start-up & Yatırım": "Startups & Funding",
+        "Güvenlik & Gizlilik": "Security & Privacy",
+        "Regülasyon & Politika": "Regulation & Policy",
+        "Araştırma & Bilim": "Research & Science",
+        "Uygulamalar": "Apps",
+        "Türkiye Gündemi": "Turkey"
+    },
+    "newsFeed": {
+        "loading": "Loading...",
+        "error": "Failed to load news stream.",
+        "tryAgain": "Try Again",
+        "noNews": "No news found yet.",
+        "readMore": "Continue Reading",
+        "noResults": "No results found matching your search.",
+        "searchContext": "Search Context",
+        "activeFilter": "active filter",
+        "source": "Source",
+        "published": "Published",
+        "category": "Category",
+        "noResultsMessage": "we couldn't find any news matching your search. Please try different keywords.",
+        "noResultsTitle": "No Results Found",
+        "hoursAgo": "{{count}} hours ago",
+        "minutesAgo": "{{count}} minutes ago",
+        "daysAgo": "{{count}} days ago",
+        "justNow": "Just now"
+    },
+    "newsDetail": {
+        "back": "Go Back",
+        "originalSource": "Visit Source",
+        "sourceLabel": "NEWS SOURCE",
+        "summaryNotice": "This content has been summarized by the n8n autonomous pipeline. Visit source for details."
+    },
+    "common": {
+        "infrastructure": "INFRASTRUCTURE",
+        "pipelineTitle": "News Pipeline Powered by n8n",
+        "pipelineDesc": "Every second, thousands of data sources are scanned by n8n autonomous agents and delivered to you instantly.",
+        "step1Title": "Data Ingestion",
+        "step1Desc": "Instant raw data entry via RSS and Webhooks.",
+        "step2Title": "Sheets Logic",
+        "step2Desc": "AI-powered cleaning on Google Sheets.",
+        "step3Title": "UI Delivery",
+        "step3Desc": "Ultra-fast Next.js 15 rendering.",
+        "pipelineActive": "System Status: Active",
+        "autonomous": "Autonomous",
+        "verified": "Verified",
+        "trending": "TRENDING",
+        "gundem": "AGENDA",
+        "categories": "Categories",
+        "showMore": "Show More",
+        "showLess": "Show Less"
+    },
+    "footer": {
+        "description": "Next-generation news center keeping the pulse of the AI ecosystem, powered by n8n + Google Sheets autonomous pipeline.",
+        "copyright": "All rights reserved.",
+        "pipelineActive": "n8n pipeline: active"
+    }
+}

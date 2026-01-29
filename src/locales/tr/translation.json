@@ -1,0 +1,80 @@
+{
+    "header": {
+        "title": "AI Gündem",
+        "tagline": "Yapay Zekâ & Teknoloji",
+        "latest": "Son Dakika",
+        "tech": "Teknoloji",
+        "ethics": "Etik",
+        "about": "Hakkında",
+        "searchPlaceholder": "Haberlerde ara..."
+    },
+    "hero": {
+        "badge": "n8n + Sheets Otomatik Haber Hattı Aktif",
+        "titlePrefix": "GELECEĞİN",
+        "titleSuffix": "HABERLERİ",
+        "description": "Yapay zeka ekosisteminin nabzını tutun. Nöral Bağlantılar, YZ atılımları ve teknoloji dünyasından en son haberler.",
+        "startReading": "Okumaya Başla",
+        "subscribe": "Bültene Abone Ol"
+    },
+    "categories": {
+        "All": "GÜNDEM",
+        "Yapay Zekâ": "Yapay Zekâ",
+        "Ürün & Platformlar": "Ürün & Platformlar",
+        "Donanım & Çipler": "Donanım & Çipler",
+        "Start-up & Yatırım": "Start-up & Yatırım",
+        "Güvenlik & Gizlilik": "Güvenlik & Gizlilik",
+        "Regülasyon & Politika": "Regülasyon & Politika",
+        "Araştırma & Bilim": "Araştırma & Bilim",
+        "Uygulamalar": "Uygulamalar",
+        "Türkiye Gündemi": "Türkiye Gündemi"
+    },
+    "newsFeed": {
+        "loading": "Yükleniyor...",
+        "error": "Haber akışı yüklenemedi.",
+        "tryAgain": "Tekrar Dene",
+        "noNews": "Henüz haber bulunamadı.",
+        "readMore": "Okumaya Devam Et",
+        "noResults": "Aramanızla eşleşen sonuç bulunamadı.",
+        "searchContext": "Arama Bağlamı",
+        "activeFilter": "aktif filtre",
+        "source": "Kaynak",
+        "published": "Yayınlandı",
+        "category": "Kategori",
+        "noResultsMessage": "aramasıyla eşleşen bir haber bulamadık. Lütfen farklı anahtar kelimeler deneyin.",
+        "noResultsTitle": "Sonuç Bulunamadı",
+        "hoursAgo": "{{count}} saat önce",
+        "minutesAgo": "{{count}} dakika önce",
+        "daysAgo": "{{count}} gün önce",
+        "justNow": "Az önce"
+    },
+    "newsDetail": {
+        "back": "Geri Dön",
+        "originalSource": "Kaynağa Git",
+        "sourceLabel": "HABER KAYNAĞI",
+        "summaryNotice": "Bu içerik n8n otonom hattı tarafından özetlenmiştir. Detaylar için kaynağı ziyaret edebilirsiniz."
+    },
+    "common": {
+        "infrastructure": "ALTYAPI",
+        "pipelineTitle": "n8n ile Güçlendirilmiş Haber Hattı",
+        "pipelineDesc": "Her saniye binlerce veri kaynağı n8n otonom agent'ları tarafından taranır ve anlık olarak size ulaştırılır.",
+        "step1Title": "Veri Toplama",
+        "step1Desc": "RSS ve Webhook'lar ile anlık ham veri girişi.",
+        "step2Title": "Sheets Mantığı",
+        "step2Desc": "Google Sheets üzerinde AI destekli temizleme.",
+        "step3Title": "UI Dağıtımı",
+        "step3Desc": "Ultra hızlı Next.js 15 render.",
+        "pipelineActive": "Sistem Durumu: Aktif",
+        "autonomous": "Otonom",
+        "verified": "Doğrulanmış",
+        "trending": "TRENDLER",
+        "gundem": "GÜNDEM",
+        "categories": "Kategoriler",
+        "showMore": "Daha Fazla",
+        "showLess": "Daha Az"
+    },
+    "footer": {
+        "description": "Yapay zekâ ekosisteminin nabzını tutan, n8n + Google Sheets otonom hattı ile beslenen yeni nesil haber merkezi.",
+        "copyright": "Tüm hakları saklıdır.",
+        "pipelineActive": "n8n hattı: aktif"
+    }
+}
