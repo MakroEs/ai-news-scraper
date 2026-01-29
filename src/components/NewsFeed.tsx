@@ -43,7 +43,7 @@ export default function NewsFeed({ category = 'All', gridClassName, className }:
         return (
             <div className="flex flex-col items-center justify-center py-20 grayscale opacity-50">
                 <div className="w-12 h-12 border-2 border-neon-blue border-t-transparent rounded-full animate-spin mb-4" />
-                <p className="text-gray-500 font-mono text-[10px] uppercase tracking-widest">f0.loading.stream</p>
+                <p className="text-gray-500 font-mono text-[10px] uppercase tracking-widest">{t('common.pipelineScanning')}</p>
             </div>
         );
     }
@@ -58,11 +58,15 @@ export default function NewsFeed({ category = 'All', gridClassName, className }:
                 <div className="bg-white/5 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 border border-white/10">
                     <SearchX className="w-10 h-10 text-gray-500" />
                 </div>
-                <h3 className="text-white text-xl font-bold mb-2">{t('newsFeed.noResultsTitle')}</h3>
-                <p className="text-gray-400 text-sm max-w-xs mx-auto mb-6">
-                    "{query}" {t('newsFeed.noResultsMessage')}
-                </p>
-                <p className="text-gray-600 text-[10px] font-mono uppercase tracking-[0.2em]">f0.neural.null_stream</p>
+                <h3 className="text-white text-xl font-bold mb-2">
+                    {query ? t('newsFeed.noResultsTitle') : t('newsFeed.noNews')}
+                </h3>
+                {query && (
+                    <p className="text-gray-400 text-sm max-w-xs mx-auto mb-6">
+                        "{query}" {t('newsFeed.noResultsMessage')}
+                    </p>
+                )}
+                <p className="text-gray-600 text-[10px] font-mono uppercase tracking-[0.2em]">{t('common.scanComplete')}</p>
             </motion.div>
         );
     }

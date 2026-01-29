@@ -70,7 +70,9 @@
         "gundem": "GÜNDEM",
         "categories": "Kategoriler",
         "showMore": "Daha Fazla",
-        "showLess": "Daha Az"
+        "showLess": "Daha Az",
+        "scanComplete": "Otonom Tarama Tamamlandı",
+        "pipelineScanning": "Nöral Veri Akışı Taranıyor..."
     },
     "footer": {
         "description": "Yapay zekâ ekosisteminin nabzını tutan, n8n + Google Sheets otonom hattı ile beslenen yeni nesil haber merkezi.",

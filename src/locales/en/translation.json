@@ -70,7 +70,9 @@
         "gundem": "AGENDA",
         "categories": "Categories",
         "showMore": "Show More",
-        "showLess": "Show Less"
+        "showLess": "Show Less",
+        "scanComplete": "Autonomous Scan Complete",
+        "pipelineScanning": "Scanning Neural Data Stream..."
     },
     "footer": {
         "description": "Next-generation news center keeping the pulse of the AI ecosystem, powered by n8n + Google Sheets autonomous pipeline.",
