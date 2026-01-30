@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useTranslation } from "react-i18next";
 import { useState } from "react";
 import { cleanBase64 } from "@/lib/imageUtils";
+import { formatDate } from "@/lib/newsData";
 
 interface GlassCardProps {
     title: string;
@@ -85,7 +86,12 @@ export default function GlassCard({
                             <span className="inline-block px-4 py-1.5 text-[10px] font-bold tracking-[0.2em] text-neon-cyan border border-neon-cyan/30 rounded-full bg-black/60 backdrop-blur-xl uppercase shadow-lg shadow-neon-cyan/10">
                                 {category}
                             </span>
-                            {publishedTime && (
+                            {date && (
+                                <span className="text-[10px] text-neon-blue font-mono bg-white/5 px-3 py-1.5 rounded-full backdrop-blur-md border border-white/5">
+                                    {formatDate(date)}
+                                </span>
+                            )}
+                            {publishedTime && !date && (
                                 <span className="text-[10px] text-gray-400 font-mono bg-white/5 px-3 py-1.5 rounded-full backdrop-blur-md border border-white/5">
                                     {publishedTime}
                                 </span>

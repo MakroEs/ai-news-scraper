@@ -243,6 +243,17 @@ export const getTranslatedTitle = (title: string, lng: string): string => {
     return translated;
 };
 
+export const formatDate = (dateStr: string): string => {
+    if (!dateStr) return "";
+    // Input format: "2026-01-27 20:47:08" or "2026-01-27"
+    const [datePart] = dateStr.split(' ');
+    const [year, month, day] = datePart.split('-');
+
+    if (!year || !month || !day) return dateStr;
+
+    return `${day}.${month}.${year}`;
+};
+
 export const getRelativeTime = (publishedTime: string, lng: string, t: any): string => {
     if (!publishedTime) return '';
 

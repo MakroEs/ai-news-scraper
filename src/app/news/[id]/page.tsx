@@ -1,6 +1,6 @@
 'use client'
 import { use, useEffect, useState } from "react";
-import { getNewsById, NewsItem } from "@/lib/newsData";
+import { getNewsById, NewsItem, formatDate } from "@/lib/newsData";
 import Background from "@/components/Background";
 import Link from "next/link";
 import { ArrowLeft, Calendar, Clock, Share2, ExternalLink } from "lucide-react";
@@ -63,7 +63,7 @@ export default function NewsDetailPage({ params }: { params: Promise<{ id: strin
                             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
                             <div className="absolute bottom-12 left-8 md:left-12 right-12 z-20">
                                 <span className="inline-block px-4 py-1.5 bg-neon-blue text-black font-bold text-[10px] rounded-full uppercase tracking-widest mb-4 shadow-[0_0_20px_rgba(0,243,255,0.4)]">
-                                    {news.Published_time}
+                                    {formatDate(news.Published_time) || news.Published_time}
                                 </span>
                                 <h1 className="text-3xl md:text-6xl font-display font-bold text-white leading-[1.05] tracking-tight">
                                     {news.Title}
@@ -84,7 +84,7 @@ export default function NewsDetailPage({ params }: { params: Promise<{ id: strin
                                 </div>
                                 <div className="flex items-center gap-3 text-gray-400">
                                     <Calendar className="w-5 h-5 text-neon-purple/60" />
-                                    <span className="text-sm font-medium">{news.Date}</span>
+                                    <span className="text-sm font-medium">{formatDate(news.Date)}</span>
                                 </div>
                                 <div className="ml-auto">
                                     <Link
